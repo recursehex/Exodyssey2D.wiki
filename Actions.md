@@ -1,0 +1,19 @@
+Moves the player can make to affect the world around them. They range from interacting with items to ranged attack moves. Certain actions cost AP (action points or energy), the player has by default 3 AP per turn to perform actions.
+- Actions that cost 1 AP
+  - Moving on foot (AP dependent on path length)
+  - Moving via vehicles
+  - Opening containers
+  - Attacking enemies & objects
+  - Usage of items on objects
+  - Taking power cells from vehicles or certain containers
+  - Moving obstacles or shoving entities
+  - Chronoclasm
+    - Shift back through time by one turn while everything else stays the same
+    - Returns time lost to Turn Timer
+    - Keep any new items obtained, only position is reverted
+    - Usable once per three grids
+- Actions that don’t cost AP
+  - Managing inventory
+  - Picking up & dropping items
+  - Turning vehicles on & off
+  - Inspecting objects
